@@ -1,5 +1,5 @@
 <h1 align="center">cNMF Usage Calculator</h1>
-<h3 align="center"><i>Browser-based calculator for fixed-reference single-cell program usage in glioma datasets.</i></h3>
+<h3 align="center">Browser-based calculator for fixed-reference single-cell program usage in glioma datasets.</h3>
 
 
 **Website:** https://cnmf-usage.tymillerlab.org
