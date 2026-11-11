@@ -1,8 +1,9 @@
-# cNMF Usage Calculator
+<h1 align="center">cNMF Usage Calculator</h1>
+<h3 align="center"><i>Browser-based calculator for fixed-reference single-cell program usage in glioma datasets.</i></h3>
 
-Browser-based calculator for fixed-reference single-cell program usage in glioma datasets.
 
 **Website:** https://cnmf-usage.tymillerlab.org
+
 
 ## What it does
 
@@ -35,31 +36,11 @@ This tool is for research, not clinical diagnosis or treatment.
 
 Human myeloid programs: Miller TE, El Farran CA, Couturier CP, et al. *Programs, origins and immunomodulatory functions of myeloid cells in glioma.* Nature 640, 1072–1082 (2025). https://doi.org/10.1038/s41586-025-08633-8
 
-Mouse ortholog-mapped spectra derive from those human programs; an associated cross-species manuscript is under review. Do not cite it as published.
+Mouse ortholog-mapped spectra derive from human derived programs; an associated cross-species manuscript is under review. Do not cite it as published.
 
 Scientific package: [cnmf-usage](https://github.com/cwru-non-academic/cnmf-usage).
 
-## Development
-
-Run locally:
-
-```bash
-cd site
-python3 -m http.server 8770 --bind 127.0.0.1
-```
-
-Open http://127.0.0.1:8770/.
-
-Run frozen-source integrity and lightweight UI checks from the repository root:
-
-```bash
-python3 tools/check_integrity.py
-python3 -m unittest discover -s tests/ui -p 'test_*.py' -v
-```
-
-These checks do **not** replace full browser numerical parity tests. Before publishing science-affecting changes, run the private three-fixture D1/B6.3 browser regression and review the outputs.
-
 ## Publishing
 
-Cloudflare Pages should publish **only `site/`**, not the repository root. The production branch is `main`. Keep private datasets, results ZIPs, and internal handoffs outside this public GitHub repository.
+Cloudflare Pages publishes **only `site/`**, the production branch is `main`.
 See [methods](docs/METHODS.md), [validation](docs/VALIDATION.md), and [release procedure](docs/RELEASE.md).
